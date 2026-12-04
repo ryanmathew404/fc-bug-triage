@@ -1,0 +1,8 @@
+requests>=2.31
+numpy>=1.26
+scikit-learn>=1.4
+google-genai>=1.0
+pytest>=8.0
+# Optional, only if you switch provider:
+# anthropic>=0.40
+# openai>=1.40
