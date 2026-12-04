@@ -1,6 +1,3 @@
-line1
-    indented
-line3
 """Turn free-text player reviews into structured issue reports with an LLM."""
 from __future__ import annotations
 
